@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Test Drive - BMW</title>
+	<link rel="stylesheet" type="text/css" href="style1.css">
+	<link rel="stylesheet"  href="all-models.html">
+	<link rel="stylesheet"  href="book-test-drive.html">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="IMG/bmw.jpg" alt="BMW Logo" width="120px">
+        </div>
+        <nav class="menu">
+            <a href="index.html">Home Page</a>
+            <a href="all-models.html">All Models</a>
+            <a href="book-test-drive.html">Book Test Drive</a>
+            <a href="dealer-system.html">Dealer System</a>
+            <a href="more-bmw.html">More BMW</a>
+			<a href="login.html">Log In</a>
+            <a href="logout.html">Log Out</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="form-container">
+            <h2>Đặt Lịch Lái Thử BMW</h2>
+            <form action="submit-form.php" method="POST">
+                <label for="name">Họ và Tên:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="phone">Số Điện Thoại:</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="car">Chọn Mẫu Xe:</label>
+                <select id="car" name="car">
+                    <option value="BMW X5">BMW X5</option>
+                    <option value="BMW X6">BMW X6</option>
+                    <option value="BMW 1000SR">BMW 1000SR</option>
+                    <option value="BMW X7">BMW X7</option>
+                    <option value="BMW 5000SR">BMW 5000SR</option>
+                </select>
+
+                <label for="date">Chọn Ngày Lái Thử:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Chọn Giờ:</label>
+                <input type="time" id="time" name="time" required>
+
+                <button type="submit">Đặt Lịch Ngay</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Đoàn Đắc Huân - BMW Vietnam</p>
+        <p>Email: <a href="mailto:huandoan405@gmail.com">huandoan405@gmail.com</a> | SĐT: <a href="tel:0963302005">0963 302 005</a></p>
+    </footer>
+</body>
+</html>

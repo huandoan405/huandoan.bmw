@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dealer System - BMW</title>
+    <link rel="stylesheet" href="style2.css">
+	<link rel="stylesheet"  href="all-models.html">
+	<link rel="stylesheet"  href="book-test-drive.html">
+	<link rel="stylesheet"  href="dealer-system.html">
+	<link rel="stylesheet"  href="more-bmw.html">
+	<link rel="stylesheet"  href="login.html">
+	<link rel="stylesheet"  href="logout.html">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="IMG/bmw.jpg" alt="BMW Logo" width="120px">
+        </div>
+        <nav class="menu">
+            <a href="index.html">Home Page</a>
+            <a href="all-models.html">All Models</a>
+            <a href="book-test-drive.html">Book Test Drive</a>
+            <a href="dealer-system.html">Dealer System</a>
+            <a href="more-bmw.html">More BMW</a>
+			<a href="login.html">Log In</a>
+            <a href="logout.html">Log Out</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Hệ Thống Đại Lý BMW</h2>
+            <p>Tìm đại lý BMW gần bạn nhất để trải nghiệm dịch vụ tốt nhất.</p>
+
+            <div class="dealer-list">
+                <div class="dealer">
+                    <h3>BMW Hà Nội</h3>
+                    <p>Địa chỉ: 30 ngõ 39 Đại Đồng - Thanh Trì - Hoàng Mai - Hà Nội</p>
+                    <p>Số điện thoại: <a href="tel:0963302005">0963302005</a></p>
+                    <p>Email: <a href="mailto:hanoi@bmw.com">hanoi@bmw.com</a></p>
+                </div>
+
+                <div class="dealer">
+                    <h3>BMW TP. Hồ Chí Minh</h3>
+                    <p>Địa chỉ: 456 Đường DOANDACHUAN - Quận 1 - TP.HCM</p>
+                    <p>Số điện thoại: <a href="tel:0963302005">0963302005</a></p>
+                    <p>Email: <a href="mailto:hcm@bmw.com">hcm@bmw.com</a></p>
+                </div>
+
+                <div class="dealer">
+                    <h3>BMW Bắc Ninh</h3>
+                    <p>Địa chỉ: Đường 281 - Lương Tài - Bắc Ninh</p>
+                    <p>Số điện thoại: <a href="tel:0963302005">0963302005</a></p>
+                    <p>Email: <a href="mailto:bacninh@bmw.com">bacninh@bmw.com</a></p>
+                </div>
+            </div>
+
+            <h3>Liên Hệ Với Chúng Tôi</h3>
+            <form action="submit-dealer.php" method="POST">
+                <label for="name">Họ và Tên:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Tin nhắn:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Gửi Liên Hệ</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Đoàn Đắc Huân - BMW Vietnam</p>
+        <p>Email: <a href="mailto:huandoan405@gmail.com">huandoan405@gmail.com</a> | SĐT: <a href="tel:0963302005">0963 302 005</a></p>
+    </footer>
+</body>
+</html>

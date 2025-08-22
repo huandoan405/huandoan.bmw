@@ -1,0 +1,122 @@
+@charset "utf-8";
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    font-family: Arial, sans-serif;
+    background-color:darkgrey;
+    color: #333;
+    line-height: 1.5;
+}
+
+header {
+    width: 100%;
+    background-color:black;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    text-transform: uppercase;
+    font-size: 24px;
+    font-weight: bold;
+}
+.menu {
+    background-color:darkgrey;
+    padding: 10px 0;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.menu a {
+    color:black;
+    text-decoration: none;
+    font-size: 16px;
+    text-transform: uppercase;
+    padding: 10px 20px;
+    margin: 0 5px;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.menu a:hover {
+    background-color:indianred;
+    color: #fff;
+}
+h2, h3 {
+    text-align: center;
+    color: #000;
+}
+
+.dealer-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.dealer {
+    background: #fff;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.dealer h3 {
+    margin: 0;
+    color: #007bb5;
+}
+
+.dealer p {
+    margin: 5px 0;
+}
+
+.dealer a {
+    color: #007bb5;
+    text-decoration: none;
+}
+
+.dealer a:hover {
+    text-decoration: underline;
+}
+
+form {
+    margin-top: 20px;
+}
+
+label {
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #00AEEF;
+    border: none;
+    color: white;
+    font-size: 18px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #007bb5;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color: white;
+    margin-top: 50px;
+}
+
+

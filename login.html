@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Nhập - BMW</title>
+    <link rel="stylesheet" href="style4.css">
+	<link rel="stylesheet"  href="all-models.html">
+	<link rel="stylesheet"  href="book-test-drive.html">
+	<link rel="stylesheet"  href="dealer-system.html">
+	<link rel="stylesheet"  href="more-bmw.html">
+	<link rel="stylesheet"  href="login.html">
+	<link rel="stylesheet"  href="logout.html">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <img src="IMG/bmw.jpg" alt="BMW Logo" width="120px">
+        </div>
+        <nav class="menu">
+            <a href="index.html">Home Page</a>
+            <a href="all-models.html">All Models</a>
+            <a href="book-test-drive.html">Book Test Drive</a>
+            <a href="dealer-system.html">Dealer System</a>
+            <a href="more-bmw.html">More BMW</a>
+			<a href="login.html">Log In</a>
+            <a href="logout.html">Log Out</a>
+        </nav>
+    </header>
+
+    <div class="login-container">
+        <h2>Đăng Nhập</h2>
+        <form action="process-login.php" method="POST">
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="password">Mật khẩu:</label>
+            <input type="password" id="password" name="password" required>
+
+            <div class="remember-forgot">
+                <label><input type="checkbox" name="remember"> Nhớ tài khoản</label>
+                <a href="#">Quên mật khẩu?</a>
+            </div>
+
+            <button type="submit">Đăng Nhập</button>
+
+            <p>Chưa có tài khoản? <a href="register.html">Đăng ký ngay</a></p>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Đoàn Đắc Huân - BMW Vietnam</p>
+        <p>Email: <a href="mailto:huandoan405@gmail.com">huandoan405@gmail.com</a> | SĐT: <a href="tel:0963302005">0963 302 005</a></p>
+    </footer>
+</body>
+</html>
